@@ -1,1 +1,5 @@
-# .github
+# Hello!
+
+You've come to the wrong place…
+👋 These aren't repositories you're looking for…
+Go to [Cyberpack](https://github.com/cyberpackpl) „proper” organisation :)
